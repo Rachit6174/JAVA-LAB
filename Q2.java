@@ -1,4 +1,4 @@
-import java.util.*;
+
 class Q2 {
       static class Node {
         int data;
