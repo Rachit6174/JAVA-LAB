@@ -1,20 +1,36 @@
 package Tue22Dec;
 import java.util.*;
 
-class Q4 {
+import java.util.Stack;
+
+public class Q4 {
+
     public String removeDuplicates(String s) {
         Stack<Character> st = new Stack<>();
-        for( int i =0; i<s.length(); i++){
+
+        for (int i = 0; i < s.length(); i++) {
             char ch = s.charAt(i);
 
-            if(!st.empty()&& st.peek()==ch){
+            if (!st.empty() && st.peek() == ch) {
                 st.pop();
-            }else st.push(ch);
+            } else {
+                st.push(ch);
+            }
         }
-        String ans = "";
-        while(!st.empty()){
-            ans = st.pop()+ ans;
+
+        StringBuilder ans = new StringBuilder();
+
+        while (!st.empty()) {
+            ans.append(st.pop());
         }
-        return ans;
+
+        return ans.reverse().toString();
+    }
+
+    public static void main(String[] args) {
+        Q4 obj = new Q4();
+        String s = "abbaca";
+
+        System.out.println(obj.removeDuplicates(s));
     }
 }
