@@ -44,9 +44,9 @@ public class BrowserHistory {
 
     public static void main(String[] args) {
         BrowserHistory browserHistory = new BrowserHistory("leetcode.com");
+        browserHistory.visit("youtube.com");
         browserHistory.visit("google.com");
         browserHistory.visit("facebook.com");
-        browserHistory.visit("youtube.com");
         System.out.println(browserHistory.back(1));    // facebook.com
         System.out.println(browserHistory.back(1));    // google.com
         System.out.println(browserHistory.forward(1)); // facebook.com
