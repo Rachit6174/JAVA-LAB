@@ -1,8 +1,7 @@
 package Tue22Dec;
-
 import java.util.Stack;
 
-class Q2 {
+public class Q2 {
     public String reverse(String s) {
         Stack<Character> st = new Stack<>();
 
@@ -17,5 +16,12 @@ class Q2 {
         }
 
         return ans.toString();
+    }
+
+    public static void main(String[] args) {
+        Q2 obj = new Q2();
+        String s = "Hello";
+
+        System.out.println(obj.reverse(s));
     }
 }
